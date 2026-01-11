@@ -1,0 +1,38 @@
+{
+  "name": "task1theme",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "browser-sync": "^3.0.4",
+    "detect-libc": "^2.1.2",
+    "enhanced-resolve": "^5.18.4",
+    "graceful-fs": "^4.2.11",
+    "gulp-postcss": "^10.0.0",
+    "gulp-rename": "^2.1.0",
+    "jiti": "^2.6.1",
+    "lightningcss": "^1.30.2",
+    "lightningcss-win32-x64-msvc": "^1.30.2",
+    "magic-string": "^0.30.21",
+    "nanoid": "^3.3.11",
+    "picocolors": "^1.1.1",
+    "postcss-import": "^16.1.1",
+    "postcss-nested": "^7.0.2",
+    "source-map-js": "^1.2.1",
+    "tapable": "^2.3.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.23",
+    "gulp": "^5.0.1",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.19"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
